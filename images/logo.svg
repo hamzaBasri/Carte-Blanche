@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="640" viewBox="0 0 680 640" role="img">
+<title>Logo Carrosserie Carte Blanche</title>
+<desc>Badge circulaire avec une voiture stylisée moitié apprêt gris moitié peinture rouge brillante, séparées par un coup de pinceau, avec un ruban portant le nom Carte Blanche</desc>
+<defs>
+<clipPath id="greyHalf">
+<rect x="-1000" y="-1000" width="2000" height="1360" transform="rotate(-30 340 360)"/>
+</clipPath>
+<clipPath id="redHalf">
+<rect x="-1000" y="360" width="2000" height="1360" transform="rotate(-30 340 360)"/>
+</clipPath>
+</defs>
+
+<circle cx="340" cy="330" r="270" fill="#ffffff" stroke="#1c1f26" stroke-width="6"/>
+<circle cx="340" cy="330" r="248" fill="none" stroke="#b3121b" stroke-width="3"/>
+
+<text x="340" y="145" text-anchor="middle" font-size="22" font-weight="500" letter-spacing="5" fill="#1c1f26" font-family="Arial, Helvetica, sans-serif">CARROSSERIE</text>
+<rect x="222" y="128" width="9" height="9" fill="#b3121b" transform="rotate(45 226.5 132.5)"/>
+<rect x="449" y="128" width="9" height="9" fill="#b3121b" transform="rotate(45 453.5 132.5)"/>
+
+<g transform="translate(340,360) rotate(-30)">
+<polygon points="-320,-55 -320,55 180,35 300,0 180,-35" fill="#b3121b" opacity="0.85"/>
+<circle cx="-332" cy="72" r="7" fill="#b3121b" opacity="0.85"/>
+<circle cx="-350" cy="94" r="4.5" fill="#b3121b" opacity="0.7"/>
+<circle cx="-302" cy="-78" r="5.5" fill="#b3121b" opacity="0.75"/>
+</g>
+
+<g clip-path="url(#greyHalf)">
+<path d="M195,395 C195,375 205,360 225,358 L250,358 C262,335 290,318 322,315 C352,312 380,320 398,338 L420,352 C445,353 465,360 478,375 C486,384 486,395 480,400 L480,405 L195,405 Z" fill="#9096a0"/>
+</g>
+<g clip-path="url(#redHalf)">
+<path d="M195,395 C195,375 205,360 225,358 L250,358 C262,335 290,318 322,315 C352,312 380,320 398,338 L420,352 C445,353 465,360 478,375 C486,384 486,395 480,400 L480,405 L195,405 Z" fill="#c41822"/>
+</g>
+<path d="M195,395 C195,375 205,360 225,358 L250,358 C262,335 290,318 322,315 C352,312 380,320 398,338 L420,352 C445,353 465,360 478,375 C486,384 486,395 480,400 L480,405 L195,405 Z" fill="none" stroke="#1c1f26" stroke-width="3"/>
+
+<circle cx="250" cy="405" r="34" fill="#1c1f26"/>
+<circle cx="250" cy="405" r="14" fill="#e8e9ec"/>
+<circle cx="430" cy="405" r="34" fill="#1c1f26"/>
+<circle cx="430" cy="405" r="14" fill="#e8e9ec"/>
+
+<polygon points="150,462 110,492 150,522" fill="#1c1f26"/>
+<polygon points="530,462 570,492 530,522" fill="#1c1f26"/>
+<rect x="150" y="462" width="380" height="60" rx="4" fill="#1c1f26" stroke="#b3121b" stroke-width="3"/>
+<text x="340" y="500" text-anchor="middle" font-size="30" font-weight="500" letter-spacing="3" fill="#ffffff" font-family="Arial, Helvetica, sans-serif">CARTE BLANCHE</text>
+</svg>
